@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin;
+    color: black;
+}
+body{
+    height: 100vh;
+     background-color:silver;
+    background-size:cover;
+    padding: 50px 5%;
+}
+.self{
+    position: relative;
+    height: 100%;
+    background-color: rgba(255, 255, 255, .1);
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 30px;
+    backdrop-filter: blur(30px);
+    transform: scale(0);
+    animation: zoom-in 1s ease forwards;
+}
+@keyframes zoom-in{
+    100% {
+        transform: scale(1);
+    }
+}
+.self-animated{
+    display: flex;
+    height: 100%;
+    gap: 60px; 
+    padding: 30px 35px ;
+    color: #fff;
+
+ }
+ .anime h2{
+    font-size: 35px;
+    line-height: 1;
+    transform: translateY(30px);
+    opacity: 0;
+    animation: slide1 1s ease forwards;
+    animation-delay: 1s;
+}
+@keyframes slide1{
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+
+ }
+ .anime p{
+    margin: 10px 0 20px;
+    font-size: 1.2em;
+    transform: translateY(30px);
+    opacity: 0;
+    animation: slide2 2s ease forwards;
+    animation-delay: 2s;
+}
+@keyframes slide2{
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+ }
+ .skills-section {
+    padding: 10px 0;
+    
+    text-align: center;
+  }
+ .skills-section h3{
+    font-size: 1.7em;
+    transform: translateY(30px);
+    opacity: 0;
+    animation: slide3 2.5s ease forwards;
+    animation-delay: 2.5s;
+}
+@keyframes slide3{
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+ }
+
+  
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 30px;
+    margin-top: 15px;
+    justify-content: center;
+    transform: translateY(30px);
+    opacity: 0;
+    animation: slide4 3s ease forwards;
+    animation-delay: 3s;
+}
+@keyframes slide4{
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+  }
+  
+  .circle-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 8px 16px rgba(0,0,0.1,1);
+    transition: transform 0.3s;
+  }
+  
+  .circle-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .progress {
+    --size: 100px;
+    --thickness: 10px;
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    background: conic-gradient(
+      #2bd800 calc(var(--value) * 1%),
+      #eee 0
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    position: relative;
+  }
+  
+  .progress::before {
+    content: '';
+    position: absolute;
+    width: calc(var(--size) - var(--thickness) * 2);
+    height: calc(var(--size) - var(--thickness) * 2);
+    background: #fff;
+    border-radius: 50%;
+  }
+  
+  .progress span {
+    position: relative;
+    font-weight: bold;
+    color: #333;
+    font-size: 18px;
+  }
+  
+  .circle-card p {
+    margin-top: 5px;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #fff;
+  }
+  
+  .tools-section {
+    margin-top: 30px;
+    text-align: center;
+  }
+  
+  .tools-section h3 {
+    font-size: 26px;
+    color: #fff;
+    margin-bottom: 20px;
+    transform: translateY(30px);
+    opacity: 0;
+    animation: slide5 3.5s ease forwards;
+    animation-delay: 3.5s;
+}
+@keyframes slide5{
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+  }
+  
+  .tools-grid {
+    display: flex;
+    justify-content: center;
+    
+    flex-wrap: wrap;
+    transform: translateY(30px);
+    opacity: 0;
+    animation: slide6 4s ease forwards;
+    animation-delay: 4s;
+}
+@keyframes slide6{
+    100%{
+        transform: translateY(0);
+        opacity: 1;
+    }
+  }
+  
+  .tool-card {
+    background: #ffffff;
+    padding: 15px ;
+    border-radius: 18px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    min-width: 120px;
+    
+  }
+  
+  .tool-card:hover {
+    transform: translateY(-5px);
+    /* box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15); */
+  }
+  
+  .tool-card p {
+    margin: 0;
+    font-weight: bold;
+    color: #007bff;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+  }
+  
